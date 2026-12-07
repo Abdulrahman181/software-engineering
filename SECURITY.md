@@ -23,8 +23,10 @@ Please do not report security vulnerabilities through public GitHub Issues, pull
 
 Use one of the following private channels:
 
-1. **GitHub Private Vulnerability Reporting**: use the repository's [Security page](https://github.com/Abdulrahman181/software-engineering/security) and choose **Report a vulnerability** when the feature is enabled.
+1. **GitHub Private Vulnerability Reporting**: open the GitHub repository where you found the issue, select its **Security** tab, and choose **Report a vulnerability** when the feature is enabled. Before submitting, verify that GitHub shows the affected repository.
 2. **Owner contact fallback**: if the private-reporting button is unavailable, open the [owner profile](https://github.com/Abdulrahman181) and use any private contact option currently offered by GitHub. Do not disclose vulnerability details in a public issue, pull request, discussion, or social post. If no private option is available, do not send sensitive details publicly; request a private channel without including the vulnerability.
+
+When submitting a private report, include:
 
 - A clear description of the issue and its potential impact.
 - The affected repository, branch, tag, version, or commit.
