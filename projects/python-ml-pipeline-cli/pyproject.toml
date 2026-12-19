@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ml-pipeline-cli"
+version = "1.0.0"
+description = "CSV profiling utility for machine-learning pipelines"
+requires-python = ">=3.11"
+
+[project.scripts]
+ml-pipeline-profile = "ml_pipeline_cli.core:main"
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
